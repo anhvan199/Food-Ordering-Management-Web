@@ -1,0 +1,130 @@
+/* Nền và màu chữ tổng thể */
+body {
+    background-color: #f8f5f2;
+    color: #5c534f;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Tiêu đề và heading */
+h1,
+h5 {
+    color: #5c534f;
+    /* Màu chữ đậm */
+    font-weight: bold;
+}
+
+/* Thanh thông báo trạng thái */
+.alert-success {
+    background-color: #d7e3da;
+    /* Màu xanh nhạt */
+    color: #2e4f38;
+    border: none;
+}
+
+.alert-danger {
+    background-color: #fde4e1;
+    /* Màu đỏ nhạt */
+    color: #9a673f;
+    border: none;
+}
+
+/* Bảng */
+.table {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+}
+
+.table th {
+    background-color: #d9c7ba;
+    /* Màu nền giống sidebar */
+    color: #4f382e;
+    /* Màu chữ */
+    border: none;
+}
+
+.table td {
+    color: #5c534f;
+}
+
+/* Nút */
+.btn-primary {
+    background-color: #d9c7ba;
+    color: #4f382e;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #ba795a;
+    /* Màu đậm hơn khi hover */
+    color: #ffffff;
+}
+
+.btn-secondary {
+    background-color: #c6b2a0;
+    color: #4f382e;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background-color: #9a8b7c;
+    color: #ffffff;
+}
+
+.btn-warning {
+    background-color: #fdeec9;
+    /* Màu vàng nhạt */
+    color: #5e4c2e;
+}
+
+.btn-warning:hover {
+    background-color: #fcd07b;
+    color: #ffffff;
+}
+
+.btn-danger {
+    background-color: #fde4e1;
+    /* Màu đỏ nhạt */
+    color: #9a673f;
+}
+
+.btn-danger:hover {
+    background-color: #e63946;
+    /* Màu đỏ đậm */
+    color: #ffffff;
+}
+
+/* Modal */
+.modal-content {
+    background-color: #f8ede3;
+    color: #5c534f;
+    border: none;
+}
+
+.modal-header {
+    background-color: #d9c7ba;
+    /* Màu tiêu đề giống sidebar */
+    color: #4f382e;
+}
+
+.modal-footer {
+    background-color: #f8f5f2;
+    /* Màu nền nhẹ */
+}
+
+/* Pagination */
+.pagination .page-item.active .page-link {
+    background-color: #d9c7ba;
+    /* Màu nền giống sidebar */
+    color: #ffffff;
+    /* Màu chữ */
+    border: none;
+}
+
+.pagination .page-link {
+    color: #4f382e;
+}
+
+.pagination .page-link:hover {
+    background-color: #ba795a;
+    color: #ffffff;
+}

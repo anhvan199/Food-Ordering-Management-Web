@@ -1,0 +1,190 @@
+/* Màu nền tổng thể */
+body {
+    background-color: #f8f5f2;
+    /* Màu nền nhẹ nhàng */
+    font-family: 'Arial', sans-serif;
+    /* Font chữ tương tự */
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #f8ede3;
+    /* Màu be nhẹ */
+    color: #4f382e;
+    /* Màu chữ tối hơn */
+    min-height: 100vh;
+    padding: 20px;
+    font-size: 16px;
+    /* Tăng kích thước chữ */
+    font-weight: bold;
+    /* Chữ đậm */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    /* Hiệu ứng đổ bóng */
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    color: #4f382e;
+    /* Màu chữ tiêu chuẩn */
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    /* Bo góc */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #d9c7ba;
+    /* Màu nhấn khi hover */
+    color: #ffffff;
+    /* Màu chữ trắng khi hover */
+}
+
+.sidebar a.active {
+    background-color: #ba795a;
+    /* Màu nổi bật khi trang hiện tại được chọn */
+    color: #ffffff;
+    /* Màu chữ trắng */
+}
+
+.sidebar i {
+    margin-right: 10px;
+    /* Khoảng cách giữa icon và text */
+    font-size: 18px;
+    color: inherit;
+    /* Màu của icon giống màu chữ */
+}
+
+/* Sidebar tiêu đề */
+.sidebar-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #5c534f;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sidebar-container {
+    position: fixed;
+    /* Gắn sidebar cố định */
+    top: 0;
+    /* Dính vào mép trên */
+    left: 0;
+    /* Dính vào mép trái */
+    width: 250px;
+    /* Chiều rộng sidebar */
+    height: 100vh;
+    /* Chiều cao toàn màn hình */
+    z-index: 1000;
+    /* Hiển thị trên các phần tử khác */
+    background-color: #f8ede3;
+    /* Màu nền sidebar */
+}
+
+.sidebar h4 {
+    margin-top: 10px;
+    /* Thêm khoảng cách bên trên cho tiêu đề */
+}
+
+.sidebar .nav-link {
+    margin: 5px 0;
+    /* Khoảng cách giữa các mục */
+    padding: 10px 15px;
+    /* Padding mục sidebar */
+    border-radius: 8px;
+    /* Bo góc các mục */
+}
+
+.sidebar .nav-link:hover {
+    background-color: #d9c7ba;
+    /* Màu nền khi hover */
+    color: #4f382e;
+    /* Màu chữ khi hover */
+}
+
+.sidebar .bg-primary {
+    background-color: #d9c7ba !important;
+    /* Màu nền mục đang chọn */
+    color: #4f382e !important;
+    /* Màu chữ mục đang chọn */
+}
+
+/* Header */
+h1 {
+    color: #5c534f;
+    /* Màu chữ đậm */
+    font-weight: bold;
+}
+
+/* Cards */
+.card {
+    border-radius: 15px;
+    /* Bo góc */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* Hiệu ứng đổ bóng */
+    border: none;
+}
+
+.card-header {
+    font-weight: bold;
+}
+
+.bg-primary {
+    background-color: #d9c7ba !important;
+    /* Màu be đậm */
+    color: #4f382e !important;
+    /* Màu chữ */
+}
+
+.bg-success {
+    background-color: #d7e3da !important;
+    /* Màu xanh nhạt */
+    color: #2e4f38 !important;
+}
+
+.bg-warning {
+    background-color: #fdeec9 !important;
+    /* Màu vàng nhạt */
+    color: #5e4c2e !important;
+}
+
+.bg-info {
+    background-color: #c6b2a0 !important;
+    /* Màu nâu nhạt */
+    color: #4f382e !important;
+}
+
+.bg-dark {
+    background-color: #c6b2a0 !important;
+    /* Màu nâu nhạt */
+    color: #4f382e !important;
+}
+
+/* Table */
+.table {
+    border: 1px solid #e5e5e5;
+    background-color: #ffffff;
+}
+
+.table th {
+    background-color: #d9c7ba;
+    /* Màu tiêu đề bảng */
+    color: #4f382e;
+    /* Màu chữ tiêu đề */
+    border: none;
+}
+
+.table td {
+    color: #5c534f;
+}
+
+/* Biểu đồ */
+#revenueChart {
+    background-color: #fff9f3;
+    /* Màu nền */
+    border-radius: 15px;
+    /* Bo góc */
+    padding: 20px;
+    /* Khoảng cách bên trong */
+}
